@@ -1,0 +1,868 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+/* Base Styles */
+.container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  font-family: 'Barlow Condensed', sans-serif;
+  pointer-events: none;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.container .line {
+  position: fixed;
+  width: 1px;
+  height: 100vh;
+  background-color: rgba(255, 255, 255, 0.18);
+  opacity: 0.3;
+  top: 0;
+  pointer-events: none;
+}
+
+.container .line1 { left: 16.67%; }
+.container .line2 { left: 33.33%; }
+.container .line3 { left: 50%; }
+.container .line4 { left: 66.67%; }
+.container .line5 { left: 83.33%; }
+
+.main-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2em;
+}
+
+/* Typography */
+strong {
+  font-weight: 500;
+  color: #cc1a1a;
+  text-shadow: 0 0 8px rgba(200, 30, 30, 0.5);
+}
+
+/* Text Selection — allow copying text content */
+.hero-text,
+.section-2 .wrapper p,
+.section-2 .wrapper h2,
+.card h2,
+.card p,
+.numbers-title h2,
+.numbers-title p,
+.info-stats,
+.abilities-list span,
+footer h3,
+.footer-tagline,
+.footer-quote,
+.footer-bottom .copyright {
+  pointer-events: auto;
+  cursor: text;
+  user-select: text;
+  touch-action: pan-y;
+}
+
+/* Header Styles */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  position: absolute;
+  width: 100%;
+  pointer-events: auto;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  letter-spacing: -1px;
+  color: #ffffff;
+  font-size: 1.4em;
+  cursor: pointer;
+  text-shadow: 0 0 10px rgba(200, 60, 60, 0.5);
+  white-space: nowrap;
+  user-select: none;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 1em;
+  text-transform: uppercase;
+}
+
+header ul li {
+  cursor: pointer;
+  padding: 6px 15px;
+  border-radius: 50px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+header ul li:hover {
+  background-color: rgba(200, 30, 30, 0.2);
+  border: 1px solid rgba(200, 30, 30, 0.5);
+  text-shadow: 0 0 8px rgba(200, 30, 30, 0.8);
+}
+
+/* Button Styles */
+button {
+  background-color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 0.8em;
+  font-weight: 600;
+  color: black;
+  font-family: 'Barlow Condensed', sans-serif;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+
+button:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #ffffff;
+}
+
+/* Section Styles */
+.section {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Section 1 — Hero */
+.section-1 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 4em;
+  padding-top: 80px;
+  gap: 30px;
+}
+
+.hero-text {
+  text-align: center;
+  max-width: 700px;
+  padding: 0 2em;
+}
+
+.hero-subtitle {
+  font-size: 0.9em;
+  letter-spacing: 0.4em;
+  color: #cc1a1a;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(200, 30, 30, 0.4);
+}
+
+.hero-text h1 {
+  font-size: 4em;
+  font-weight: 200;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  line-height: 0.95em;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 15px 0;
+}
+
+.hero-desc {
+  font-size: 1em;
+  font-family: 'Roboto Flex', sans-serif;
+  font-weight: 300;
+  line-height: 1.6em;
+  color: rgba(255, 255, 255, 0.6);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.hero-videos {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.hero-videos video {
+  width: 280px;
+  height: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Section 2 — Text */
+.wrapper p,
+.section-3 p {
+  font-size: 1em;
+  font-family: 'Roboto Flex', sans-serif;
+  font-weight: 300;
+  line-height: 1.6em;
+  color: #ffffff;
+}
+
+.section-2 {
+  align-items: center;
+  justify-content: flex-start;
+  padding: 4em 0 4em 6em;
+}
+
+.section-2 .wrapper {
+  width: 100%;
+  max-width: 600px;
+}
+
+.section-2 .wrapper h2 {
+  font-size: 4em;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  line-height: 0.9em;
+  padding: 0;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 0 10px rgba(200, 30, 30, 0.3);
+}
+
+.section-2 .wrapper h2:first-child {
+  margin-top: 0;
+}
+
+.section-2 .wrapper p {
+  font-weight: 200;
+  line-height: 1.7em;
+  padding: 20px 25px;
+  font-family: 'Roboto Flex', sans-serif;
+  color: #ffffff;
+  background-color: rgba(40, 5, 5, 0.3);
+  border-left: 2px solid #cc4444;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Section 2 — Stats */
+.info-stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-size: 2.5em;
+  font-weight: 300;
+  color: #ffffff;
+  line-height: 1;
+  text-shadow: 0 0 10px rgba(200, 30, 30, 0.4);
+}
+
+.stat-label {
+  font-size: 0.75em;
+  font-family: 'Roboto Flex', sans-serif;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 5px;
+}
+
+/* Section 3 — Cards */
+.section-3 {
+  align-items: center;
+  justify-content: flex-end;
+  padding: 4em 6em 4em 0;
+  gap: 30px;
+}
+
+.numbers-title {
+  width: 380px;
+  margin-top: -100px;
+}
+
+.numbers-title h2 {
+  font-size: 4em;
+  font-weight: 200;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+  line-height: 0.9em;
+  padding: 0;
+  margin-bottom: 20px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.card-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 450px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px 28px;
+  border-radius: 16px;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(200, 80, 80, 0.15);
+  border-left: 3px solid rgba(200, 30, 30, 0.4);
+  transition: border-color 0.3s ease;
+}
+
+.card:hover {
+  border-left-color: rgba(200, 30, 30, 0.8);
+}
+
+.card h2 {
+  font-size: 3.5em;
+  font-weight: 200;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin: 0;
+  color: #ffffff;
+  text-shadow: 0 0 12px rgba(200, 80, 80, 0.4);
+  flex-shrink: 0;
+  min-width: 90px;
+}
+
+.card p {
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 300;
+  font-size: 0.95em;
+  line-height: 1.5em;
+  margin: 0;
+}
+
+/* Section 3 — Abilities List */
+.abilities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.abilities-list span {
+  padding: 6px 16px;
+  border: 1px solid rgba(200, 30, 30, 0.3);
+  border-radius: 50px;
+  font-size: 0.85em;
+  font-family: 'Roboto Flex', sans-serif;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(40, 5, 5, 0.3);
+  letter-spacing: 0.05em;
+}
+
+/* Footer Styles */
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  padding: 5em 5em 2.5em;
+  min-height: 50vh;
+  color: white;
+  background: linear-gradient(to bottom, #000000 0%, #0a0505 100%);
+  border-top: 1px solid rgba(200, 30, 30, 0.3);
+  gap: 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  gap: 40px;
+}
+
+.footer-left h3 {
+  text-transform: uppercase;
+  font-size: clamp(3em, 6vw, 7em);
+  line-height: 0.85;
+  margin: 0;
+  padding: 0;
+  color: #ffffff;
+  text-shadow: 0 0 20px rgba(200, 30, 30, 0.5);
+}
+
+.footer-tagline {
+  color: #cc1a1a;
+  text-transform: uppercase;
+  font-size: clamp(2em, 5vw, 5.5em);
+  line-height: 1em;
+  margin: 5px 0 0 0;
+  padding: 0;
+  text-shadow: 0 0 15px rgba(200, 30, 30, 0.4);
+}
+
+.footer-right {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding-top: 10px;
+}
+
+.footer-quote {
+  font-size: 1.15em;
+  font-family: 'Roboto Flex', sans-serif;
+  font-style: italic;
+  font-weight: 200;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1.6em;
+  border-left: 2px solid rgba(200, 30, 30, 0.35);
+  padding-left: 18px;
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links span {
+  font-size: 0.85em;
+  font-family: 'Roboto Flex', sans-serif;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  pointer-events: auto;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links span:hover {
+  color: #cc1a1a;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-bottom .copyright {
+  font-size: 0.8em;
+  font-family: 'Roboto Flex', sans-serif;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.3);
+  margin: 0;
+  padding: 0;
+  text-transform: none;
+}
+
+/* ==================== */
+/* Media Queries        */
+/* ==================== */
+
+/* Tablet — 1030px */
+@media only screen and (max-width: 1030px) {
+  .hero-text h1 {
+    font-size: 3em;
+  }
+
+  .hero-videos video {
+    width: 220px;
+    height: 160px;
+  }
+
+  .card-wrapper {
+    width: 400px;
+  }
+
+  .card h2 {
+    font-size: 3em;
+    min-width: 80px;
+  }
+
+  .section-3 {
+    padding-right: 3em;
+    gap: 25px;
+  }
+}
+
+/* Small Tablet — 900px */
+@media only screen and (max-width: 900px) {
+  .hero-videos video {
+    width: 180px;
+    height: 130px;
+  }
+
+  .section-2 {
+    padding-left: 2em;
+  }
+
+  .section-2 .wrapper h2 {
+    font-size: 3em;
+  }
+
+  .section-2 .wrapper p {
+    padding: 15px;
+    font-size: 0.9em;
+  }
+
+  .section-3 {
+    justify-content: center;
+    padding: 4em 2em;
+    gap: 20px;
+  }
+
+  .card-wrapper {
+    width: 360px;
+  }
+
+  .card h2 {
+    font-size: 2.8em;
+    min-width: 70px;
+  }
+
+  .card {
+    padding: 16px 22px;
+    gap: 18px;
+  }
+
+  .numbers-title {
+    margin-top: 0;
+    width: 280px;
+  }
+
+  .numbers-title h2 {
+    font-size: 3.2em;
+  }
+
+  .numbers-title p {
+    font-size: 0.95em;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-right {
+    max-width: 100%;
+  }
+
+  footer {
+    padding: 4em 3em 2em;
+  }
+}
+
+/* 750px */
+@media only screen and (max-width: 750px) {
+  .container .line1,
+  .container .line3,
+  .container .line5 {
+    display: none;
+  }
+
+  .container .line2 {
+    left: 33.33%;
+  }
+
+  .container .line4 {
+    left: 66.67%;
+  }
+
+  header ul {
+    display: none;
+  }
+
+  .section-1 {
+    padding-bottom: 4em;
+    gap: 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2em;
+  }
+
+  .hero-desc {
+    font-size: 0.85em;
+  }
+
+  .hero-videos video {
+    width: 150px;
+    height: 110px;
+  }
+
+  .hero-videos {
+    gap: 10px;
+  }
+
+  .info-stats {
+    gap: 20px;
+  }
+
+  .stat-number {
+    font-size: 2em;
+  }
+
+  .abilities-list span {
+    font-size: 0.65em;
+  }
+
+  .section-2 {
+    padding: 3em 1.5em;
+  }
+
+  .section-2 .wrapper h2 {
+    font-size: 2.5em;
+  }
+
+  .section-3 {
+    flex-direction: column;
+    align-items: center;
+    padding: 4em 2em;
+    gap: 25px;
+  }
+
+  .card-wrapper {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .numbers-title {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+  }
+
+  footer {
+    padding: 3em 2em 2em;
+    min-height: 45vh;
+    gap: 30px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .footer-left h3 {
+    font-size: clamp(2.5em, 5vw, 5em);
+  }
+
+  .footer-tagline {
+    font-size: clamp(1.8em, 4vw, 4em);
+  }
+
+  .footer-right {
+    max-width: 100%;
+  }
+
+  .footer-links {
+    gap: 15px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-start;
+  }
+}
+
+/* Phone — 550px */
+@media only screen and (max-width: 550px) {
+  .main-wrapper {
+    padding: 0 1em;
+  }
+
+  header {
+    padding: 15px 20px;
+  }
+
+  .brand {
+    font-size: 1.1em;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8em;
+  }
+
+  .hero-desc {
+    font-size: 0.8em;
+  }
+
+  .hero-videos video {
+    width: 120px;
+    height: 85px;
+  }
+
+  .info-stats {
+    gap: 15px;
+  }
+
+  .stat-number {
+    font-size: 1.6em;
+  }
+
+  .stat-label {
+    font-size: 0.65em;
+  }
+
+  .section-2 .wrapper h2 {
+    font-size: 2em;
+  }
+
+  .section-2 .wrapper p {
+    padding: 12px;
+    font-size: 0.85em;
+  }
+
+  .card-wrapper {
+    width: 100%;
+  }
+
+  .card {
+    padding: 16px 18px;
+    gap: 14px;
+  }
+
+  .card h2 {
+    font-size: 2.5em;
+    min-width: 60px;
+  }
+
+  .card p {
+    font-size: 0.85em;
+  }
+
+  .numbers-title h2 {
+    font-size: 2.8em;
+  }
+
+  .numbers-title p {
+    font-size: 0.9em;
+  }
+
+  footer {
+    padding: 2.5em 1.5em 1.5em;
+    min-height: 40vh;
+    gap: 20px;
+  }
+
+  .footer-left h3 {
+    font-size: clamp(2em, 5vw, 3.5em);
+  }
+
+  .footer-tagline {
+    font-size: clamp(1.5em, 4vw, 2.5em);
+  }
+
+  .footer-quote {
+    font-size: 0.9em;
+    padding-left: 14px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .footer-links span {
+    font-size: 0.8em;
+  }
+
+  .footer-bottom .copyright {
+    font-size: 0.7em;
+  }
+}
+
+/* Small Phone — 400px */
+@media only screen and (max-width: 400px) {
+  .brand {
+    font-size: 1em;
+  }
+
+  button {
+    padding: 8px 15px;
+    font-size: 0.7em;
+  }
+
+  .hero-text h1 {
+    font-size: 1.5em;
+  }
+
+  .hero-subtitle {
+    font-size: 0.7em;
+    letter-spacing: 0.3em;
+  }
+
+  .hero-videos video {
+    width: 95px;
+    height: 68px;
+  }
+
+  .hero-videos {
+    gap: 6px;
+  }
+
+  .section-2 .wrapper h2 {
+    font-size: 1.8em;
+  }
+
+  .card h2 {
+    font-size: 2.2em;
+    min-width: 50px;
+  }
+
+  .card {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  footer {
+    padding: 2em 1em 1.5em;
+    min-height: 35vh;
+    gap: 18px;
+  }
+
+  .footer-left h3 {
+    font-size: 2em;
+  }
+
+  .footer-tagline {
+    font-size: 1.4em;
+  }
+
+  .footer-quote {
+    font-size: 0.8em;
+    padding-left: 12px;
+    line-height: 1.5em;
+  }
+
+  .footer-links span {
+    font-size: 0.7em;
+    letter-spacing: 0.05em;
+  }
+
+  .footer-bottom .copyright {
+    font-size: 0.65em;
+  }
+}
